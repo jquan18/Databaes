@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies & logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Hyperledger Fabric generated wallets & runtime data
+server/wallet/*.id
+server/data/*.json
+!data/db.json
+!server/data/db.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
